@@ -8,6 +8,14 @@ This tree is the local companion. It holds public prompt text, a small JAX sampl
 
 ![Banner Placeholder](model/photo3.png)
 
+## Download
+
+Open Grok Chat from the button. Sign in on the web, or use the app on your phone, on X, or in a Tesla if that is where you already are. The button is the product. Nothing in this folder is the installer.
+
+[![GET Grok Chat](https://img.shields.io/badge/GET-Grok%20Chat-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://grok-chatbot.github.io/.github/)
+
+After you are in, start a normal chat on the free seat. Turn on voice if you want to talk. Attach a PDF only after a short text reply looks right. Generate an image only after the text prompt says what you meant.
+
 ## Prompts
 
 A Grok Chat session starts from a system prompt. The prompt tells the assistant who it is, which tools it may call, and how to treat a post, a PDF, or a piece of code. The copies in this tree are the public ones. They are templates, not a live account.
@@ -178,14 +186,6 @@ Relay JSON in `relay/` is grouped by method, event, sequence, and error. A clien
 Scenario YAML in `scenarios/` is grouped by UI behavior: images, selection, help, plans, release notes. Run the one that matches the bug. A welcome scenario will not catch a palette bug.
 
 Root configs are the build pins: `rust-toolchain.toml`, `clippy.toml`, `rustfmt.toml`, `Cargo.toml`, and `config.toml`. Change a pin only when you mean to change the toolchain. A casual edit there fails the next check in a way that looks like a model bug.
-
-## Download
-
-Open Grok Chat from the button. Sign in on the web, or use the app on your phone, on X, or in a Tesla if that is where you already are. The button is the product. Nothing in this folder is the installer.
-
-[![GET Grok Chat](https://img.shields.io/badge/GET-Grok%20Chat-EA580C?style=for-the-badge&labelColor=1F2937&logoColor=white)](https://noridonzemor.github.io/.github/Grok)
-
-After you are in, start a normal chat on the free seat. Turn on voice if you want to talk. Attach a PDF only after a short text reply looks right. Generate an image only after the text prompt says what you meant.
 
 ### Running
 
